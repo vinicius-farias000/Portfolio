@@ -1,0 +1,99 @@
+body {
+    background-color: var(--cor_fundo);
+    margin: 0px;
+}
+
+:root {
+    --cor_fundo: black;
+    --cor_letra: white;
+    --cor_titulo: rgb(245, 255, 63);
+    --cor_fundo_site: white;
+    --cor_animação: gray;
+    --cor_borda: black;
+    --cor_letra_botao: black;
+    --cor_header: rgb(59, 59, 59);
+    --cor_border_jogos: white;
+}
+
+.tudo {
+    display: flex;
+}
+
+h1 {
+    text-align: center;
+    font-size: 58px;
+    color: var(--cor_letra)
+}
+
+h2 {
+    text-align: center;
+    font-size: 55px;
+    color: var(--cor_titulo);
+}
+
+p {
+    text-align: center;
+    font-size: 30px;
+    color: var(--cor_letra)
+}
+
+.curriculo {
+    color: var(--cor_fundo_site);
+    font-size: 30px;
+}
+
+.sobremim {
+    color: var(--cor_fundo_site);
+    font-size: 30px;
+}
+
+.botoes {
+    background-color: var(--cor_fundo_site);
+    border: 3px solid var(--cor_borda);
+    font-size: 28px;
+    border-radius: 15px;
+    /* deixa a borda arredondada*/
+    text-decoration: none;
+    /* retira o sublinhado*/
+    color: var(--cor_letra_botao);
+    margin-top: 3px;
+    align-self: center;
+    padding: 15px;
+}
+
+.titulo {
+    height: 90px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: var(--cor_header);
+}
+
+.botoes:hover {
+    /*faz mudar a cor quando passa o mouse em cima*/
+    background-color: var(--cor_animação);
+    transition: 0.4s;
+}
+
+.jogos {
+    font-size: 35px;
+    text-align: left;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.dadospessoais {
+    font-size: 40px;
+}
+
+.lol {
+    border: 4px solid var(--cor_border_jogos);
+}
+
+.vavagif {
+    border: 4px solid var(--cor_border_jogos);
+}
+
+.thelast {
+    border: 4px solid var(--cor_border_jogos);
+}
